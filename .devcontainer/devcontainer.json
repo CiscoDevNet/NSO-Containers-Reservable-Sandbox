@@ -1,9 +1,9 @@
 {
   "name": "nso",
-  "image": "nso-devnet/reservable-sandbox:6.2.5",
+  "image": "docker.io/library/cisco-nso-prod:6.5",
   "runArgs": ["--env-file", "sandbox_env_vars.sh"],
   "overrideCommand": false,
-  "containerUser": "developer",
+  "containerUser": "nso",
   "forwardPorts": [22, 179, 443, 2024, 4369, 8080],
   "features": {
     "ghcr.io/devcontainers/features/git:1": {},
